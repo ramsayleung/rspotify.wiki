@@ -1,1 +1,1 @@
-Welcome to the rspotify wiki!
+Welcome to the RSpotify wiki!
